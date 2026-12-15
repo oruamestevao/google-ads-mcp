@@ -27,4 +27,4 @@ EXPOSE 8080
 
 # Define the command to run the server
 # This uses the entry point defined in pyproject.toml
-CMD ["google-ads-mcp"]
+CMD ["python", "/app/render_pilot.py"]
