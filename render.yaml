@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: acelera-google-ads-mcp-piloto
+    runtime: docker
+    plan: free
+    branch: render-piloto-v0.0.6
+    autoDeployTrigger: off
+    envVars:
+      - key: GOOGLE_ADS_MCP_OAUTH_CLIENT_ID
+        sync: false
+      - key: GOOGLE_ADS_MCP_OAUTH_CLIENT_SECRET
+        sync: false
+      - key: GOOGLE_ADS_MCP_JWT_SIGNING_KEY
+        generateValue: true
